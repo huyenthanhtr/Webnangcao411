@@ -1,0 +1,7 @@
+.item:hover {
+    font-weight: bold;
+    cursor: pointer;
+}
+.selected {
+    color: rgb(0, 255, 42);
+}
